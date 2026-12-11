@@ -1,0 +1,13 @@
+条件	配置名	4B预填可解码	4B自主可解码	8B预填可解码	8B自主可解码	可解码合计	计划制作数	原始回执
+无附加 skill	formal2_no_skills	6	6	6	6	24	24	本地模型自主编排/首批开发实验/无skill24部开发成片解码记录.tsv
+摘要 skill	formal2_summary_skill	6	6	6	6	24	24	本地模型自主编排/首批开发实验/单项摘要skill24部开发成片解码记录.tsv
+经济 skill	formal_spec_economy_skill	6	6	6	6	24	24	本地模型自主编排/首批开发实验/单项经济skill24部开发成片解码记录.tsv
+地图 skill	formal_spec_map_skill	6	6	6	6	24	24	本地模型自主编排/首批开发实验/单项地图skill24部开发成片解码记录.tsv
+返修 skill	formal_spec_repair2_skill	6	6	6	6	24	24	本地模型自主编排/首批开发实验/单项返修skill24部开发成片解码记录.tsv
+转折 skill	turn_z	6	6	6	6	24	24	本地模型自主编排/专项skill单开/转折skill_24部制作与解码回执.tsv
+摘要＋地图＋转折	baseline_reproduction	6	6	6	6	24	24	本地模型自主编排/首批开发实验/摘要地图转折组合24部开发成片解码记录.tsv
+经济＋返修＋选法	enhanced_validation	6	6	6	6	24	24	本地模型自主编排/首批开发实验/经济返修选法组合24部开发成片解码记录.tsv
+等调用复读	formal2_no_skills_reread	6	6	6	5	23	24	本地模型自主编排/四组正式工作流筛选/返修逐片含02失败和空V.tsv
+等调用看片	formal2_no_skills_watch	6	6	6	5	23	24	本地模型自主编排/四组正式工作流筛选/返修逐片含02失败和空V.tsv
+主动截取小地图	formal_1_new_config	6	6	6	6	24	24	本地模型自主编排/四组正式工作流筛选/小地图逐片成片与V覆盖.tsv
+直接提供同图	formal_2_new_config	6	6	6	6	24	24	本地模型自主编排/四组正式工作流筛选/小地图逐片成片与V覆盖.tsv

@@ -1,0 +1,49 @@
+{
+  "id": "13",
+  "model": "qwen3-vl:4b-instruct-q4_K_M",
+  "prompt_sha256": "fd783b5428e904ddbc14967c8940a08f2bb26492b719e56e1e76921c7b030d65",
+  "input_montage_sha256": "a5952d591b9a08291d9eda2addfbfa0ebb0960efeb8bee71a60544eb5b2c20ad",
+  "round": "自主选法",
+  "endpoint": "http://127.0.0.1:11434/v1",
+  "adapter": "local_harness.OpenAIProvider.complete",
+  "plugins": [],
+  "skills": [],
+  "tools": [],
+  "request_options": {
+    "temperature": 0,
+    "max_tokens": 650,
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "timeout_s": 600,
+  "shared_input": "../共同输入/13.json",
+  "role": "user",
+  "content_order": [
+    "image_url",
+    "text"
+  ],
+  "started": "2026-11-22T17:51:59.302686+08:00",
+  "finished": "2026-11-22T17:52:01.210046+08:00",
+  "duration_s": 1.907,
+  "attempt": 1,
+  "attempt_log": [],
+  "server_model": "qwen3-vl:4b-instruct-q4_K_M",
+  "server_id": "chatcmpl-742",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 2251,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    },
+    "completion_tokens": 94,
+    "total_tokens": 2345
+  },
+  "raw_response": "{\n  \"method\": \"推进阶段及相邻画面证据间隔\",\n  \"reason\": \"该方法直接记录了从围攻转为拆塔的视觉确认时间节点及时间差。\",\n  \"evidence\": \"画面在401秒时为围攻，407秒时为拆塔，间隔6秒。\",\n  \"limit\": \"仅基于三帧画面的视觉确认时间点，未包含中间过程细节。\"\n}",
+  "structured": {
+    "method": "推进阶段及相邻画面证据间隔",
+    "reason": "该方法直接记录了从围攻转为拆塔的视觉确认时间节点及时间差。",
+    "evidence": "画面在401秒时为围攻，407秒时为拆塔，间隔6秒。",
+    "limit": "仅基于三帧画面的视觉确认时间点，未包含中间过程细节。"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "02",
+  "model": "qwen3-vl:8b-instruct-q4_K_M",
+  "prompt_sha256": "035299cdb1b2473be844b0a6b9a0c0db451bb6a62da22de730c6f3ac683c9065",
+  "input_montage_sha256": "57af659abfdf4c1c2ce8907cd329ffbbfb75e66f42f45934dd81ae21d9662c1f",
+  "round": "自主选法",
+  "endpoint": "http://127.0.0.1:11434/v1",
+  "adapter": "local_harness.OpenAIProvider.complete",
+  "plugins": [],
+  "skills": [],
+  "tools": [],
+  "request_options": {
+    "temperature": 0,
+    "max_tokens": 650,
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "timeout_s": 600,
+  "shared_input": "../共同输入/02.json",
+  "role": "user",
+  "content_order": [
+    "image_url",
+    "text"
+  ],
+  "started": "2026-11-22T17:52:12.696303+08:00",
+  "finished": "2026-11-22T17:52:17.520440+08:00",
+  "duration_s": 4.824,
+  "attempt": 1,
+  "attempt_log": [],
+  "server_model": "qwen3-vl:8b-instruct-q4_K_M",
+  "server_id": "chatcmpl-502",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 2657,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    },
+    "completion_tokens": 110,
+    "total_tokens": 2767
+  },
+  "raw_response": "{\n  \"method\": \"团队经济差\",\n  \"reason\": \"问题直接询问经济领先状态转变，团队经济差是唯一能直接反映此状态的指标。\",\n  \"evidence\": \"在13:01（33秒）时，上海EDG.M经济40.3k领先北京WB的39k，经济差为1.3k，首次实现经济领先。\",\n  \"limit\": \"仅适用于经济差发生转变的时刻，不适用于非经济相关问题。\"\n}",
+  "structured": {
+    "method": "团队经济差",
+    "reason": "问题直接询问经济领先状态转变，团队经济差是唯一能直接反映此状态的指标。",
+    "evidence": "在13:01（33秒）时，上海EDG.M经济40.3k领先北京WB的39k，经济差为1.3k，首次实现经济领先。",
+    "limit": "仅适用于经济差发生转变的时刻，不适用于非经济相关问题。"
+  }
+}

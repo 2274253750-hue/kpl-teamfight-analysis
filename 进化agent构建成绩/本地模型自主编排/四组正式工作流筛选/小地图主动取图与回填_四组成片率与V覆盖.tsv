@@ -1,0 +1,5 @@
+size	mode	planned	A_films	B_films	paired_films	scored_pairs	A_completion_rate	B_completion_rate	paired_coverage	score_coverage_among_pairs	mean_delta
+4	auto	6	6	6	6	0	1.0	1.0	1.0	0.0	
+4	guided	6	6	6	6	0	1.0	1.0	1.0	0.0	
+8	auto	6	6	6	6	0	1.0	1.0	1.0	0.0	
+8	guided	6	6	6	6	0	1.0	1.0	1.0	0.0	

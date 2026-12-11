@@ -1,0 +1,49 @@
+{
+  "id": "05",
+  "model": "qwen3-vl:8b-instruct-q4_K_M",
+  "prompt_sha256": "3e58b4e952d5c0f870ebfd6d29824e47d1925bfa37d24e5eed80b9ba0f5c1f06",
+  "input_montage_sha256": "a55f42c234ccc0b50373ce2d24e8c5e35854c1b174ae3f1845572e0fc5145b88",
+  "round": "自主选法",
+  "endpoint": "http://127.0.0.1:11434/v1",
+  "adapter": "local_harness.OpenAIProvider.complete",
+  "plugins": [],
+  "skills": [],
+  "tools": [],
+  "request_options": {
+    "temperature": 0,
+    "max_tokens": 650,
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "timeout_s": 600,
+  "shared_input": "../共同输入/05.json",
+  "role": "user",
+  "content_order": [
+    "image_url",
+    "text"
+  ],
+  "started": "2026-11-22T17:52:27.669342+08:00",
+  "finished": "2026-11-22T17:52:32.471993+08:00",
+  "duration_s": 4.803,
+  "attempt": 1,
+  "attempt_log": [],
+  "server_model": "qwen3-vl:8b-instruct-q4_K_M",
+  "server_id": "chatcmpl-692",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 2203,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    },
+    "completion_tokens": 117,
+    "total_tokens": 2320
+  },
+  "raw_response": "{\n  \"method\": \"同一地点可见的己方队员与兵线\",\n  \"reason\": \"问题核心是确认JDG前压时己方兵线推进到水晶前的具体位置。\",\n  \"evidence\": \"在13:55（430.0秒）画面中，水晶前可见JDG队员与技能，水晶上方仍有血条，表明兵线已推进至水晶前。\",\n  \"limit\": \"仅限于13:55画面中水晶前区域的兵线与队员位置。\"\n}",
+  "structured": {
+    "method": "同一地点可见的己方队员与兵线",
+    "reason": "问题核心是确认JDG前压时己方兵线推进到水晶前的具体位置。",
+    "evidence": "在13:55（430.0秒）画面中，水晶前可见JDG队员与技能，水晶上方仍有血条，表明兵线已推进至水晶前。",
+    "limit": "仅限于13:55画面中水晶前区域的兵线与队员位置。"
+  }
+}

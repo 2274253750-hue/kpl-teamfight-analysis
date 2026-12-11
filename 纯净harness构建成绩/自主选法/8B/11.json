@@ -1,0 +1,49 @@
+{
+  "id": "11",
+  "model": "qwen3-vl:8b-instruct-q4_K_M",
+  "prompt_sha256": "8552e54574fe550d1368cac78b49eb8b4ee6dc7b4a356b2436811be69286db71",
+  "input_montage_sha256": "4e9569d8a49cd86596acafa7b3751f53e8f20d763f56cbce848d4b7a67ac623a",
+  "round": "自主选法",
+  "endpoint": "http://127.0.0.1:11434/v1",
+  "adapter": "local_harness.OpenAIProvider.complete",
+  "plugins": [],
+  "skills": [],
+  "tools": [],
+  "request_options": {
+    "temperature": 0,
+    "max_tokens": 650,
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "timeout_s": 600,
+  "shared_input": "../共同输入/11.json",
+  "role": "user",
+  "content_order": [
+    "image_url",
+    "text"
+  ],
+  "started": "2026-11-22T17:52:55.905891+08:00",
+  "finished": "2026-11-22T17:53:01.328353+08:00",
+  "duration_s": 5.422,
+  "attempt": 1,
+  "attempt_log": [],
+  "server_model": "qwen3-vl:8b-instruct-q4_K_M",
+  "server_id": "chatcmpl-664",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 2289,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    },
+    "completion_tokens": 138,
+    "total_tokens": 2427
+  },
+  "raw_response": "{\n  \"method\": \"区间新增击杀与交换差\",\n  \"reason\": \"该方法直接衡量JDG能否通过击杀转化优势，符合‘第一击能否转为持续优势’的核心问题。\",\n  \"evidence\": \"在226.0s至234.0s区间，JDG新增1击杀，WB新增2击杀，但JDG击杀数从0升至1，WB从2升至3，显示JDG击杀增长但未超越WB。\",\n  \"limit\": \"仅覆盖226.0s至234.0s，未包含后续更长时间的持续优势验证。\"\n}",
+  "structured": {
+    "method": "区间新增击杀与交换差",
+    "reason": "该方法直接衡量JDG能否通过击杀转化优势，符合‘第一击能否转为持续优势’的核心问题。",
+    "evidence": "在226.0s至234.0s区间，JDG新增1击杀，WB新增2击杀，但JDG击杀数从0升至1，WB从2升至3，显示JDG击杀增长但未超越WB。",
+    "limit": "仅覆盖226.0s至234.0s，未包含后续更长时间的持续优势验证。"
+  }
+}

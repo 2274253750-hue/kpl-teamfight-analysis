@@ -1,0 +1,49 @@
+{
+  "id": "08",
+  "model": "qwen3-vl:8b-instruct-q4_K_M",
+  "prompt_sha256": "0cb8f374291689ebd5023da50f43035ddfac992c8b45b11cbf6ed9ee025a0911",
+  "input_montage_sha256": "22b4f934d28666a15c64593dfd4389e08be1095a6739b0a4fc3153744615c327",
+  "round": "自主选法",
+  "endpoint": "http://127.0.0.1:11434/v1",
+  "adapter": "local_harness.OpenAIProvider.complete",
+  "plugins": [],
+  "skills": [],
+  "tools": [],
+  "request_options": {
+    "temperature": 0,
+    "max_tokens": 650,
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "timeout_s": 600,
+  "shared_input": "../共同输入/08.json",
+  "role": "user",
+  "content_order": [
+    "image_url",
+    "text"
+  ],
+  "started": "2026-11-22T17:52:41.666757+08:00",
+  "finished": "2026-11-22T17:52:46.207170+08:00",
+  "duration_s": 4.54,
+  "attempt": 1,
+  "attempt_log": [],
+  "server_model": "qwen3-vl:8b-instruct-q4_K_M",
+  "server_id": "chatcmpl-694",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 2302,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    },
+    "completion_tokens": 109,
+    "total_tokens": 2411
+  },
+  "raw_response": "{\n  \"method\": \"两次交锋的地标变化\",\n  \"reason\": \"问题聚焦于主宰坑内交战位置及后续镜头转移，需通过地标变化确认交战区域。\",\n  \"evidence\": \"第351秒主宰坑西侧与南沿交战，第356秒镜头转向北岸，第361秒移至上半野区。\",\n  \"limit\": \"仅限于主宰坑及周边区域的地标变化，不涉及其他地图区域。\"\n}",
+  "structured": {
+    "method": "两次交锋的地标变化",
+    "reason": "问题聚焦于主宰坑内交战位置及后续镜头转移，需通过地标变化确认交战区域。",
+    "evidence": "第351秒主宰坑西侧与南沿交战，第356秒镜头转向北岸，第361秒移至上半野区。",
+    "limit": "仅限于主宰坑及周边区域的地标变化，不涉及其他地图区域。"
+  }
+}

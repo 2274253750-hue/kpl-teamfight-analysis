@@ -1,0 +1,49 @@
+{
+  "id": "12",
+  "model": "qwen3-vl:8b-instruct-q4_K_M",
+  "prompt_sha256": "bb4d64afd5003054073c7b4c4e2cc846e42232130cba289edf68b6285a7dda2b",
+  "input_montage_sha256": "a3673983225ed33a1fdbcd32db3ce2b0be104fa418479d4cdbc9cb0a557984ad",
+  "round": "自主选法",
+  "endpoint": "http://127.0.0.1:11434/v1",
+  "adapter": "local_harness.OpenAIProvider.complete",
+  "plugins": [],
+  "skills": [],
+  "tools": [],
+  "request_options": {
+    "temperature": 0,
+    "max_tokens": 650,
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "timeout_s": 600,
+  "shared_input": "../共同输入/12.json",
+  "role": "user",
+  "content_order": [
+    "image_url",
+    "text"
+  ],
+  "started": "2026-11-22T17:53:01.332317+08:00",
+  "finished": "2026-11-22T17:53:05.400007+08:00",
+  "duration_s": 4.068,
+  "attempt": 1,
+  "attempt_log": [],
+  "server_model": "qwen3-vl:8b-instruct-q4_K_M",
+  "server_id": "chatcmpl-28",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 2334,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    },
+    "completion_tokens": 91,
+    "total_tokens": 2425
+  },
+  "raw_response": "{\n  \"method\": \"全队存活人数差\",\n  \"reason\": \"问题直接询问哪队留下更多存活队员，需统计各队当前存活人数。\",\n  \"evidence\": \"在373.0秒画面中，北京JDG存活5人，北京WB存活4人，差值为1。\",\n  \"limit\": \"仅限于画面中可直接数出的存活队员数量。\"\n}",
+  "structured": {
+    "method": "全队存活人数差",
+    "reason": "问题直接询问哪队留下更多存活队员，需统计各队当前存活人数。",
+    "evidence": "在373.0秒画面中，北京JDG存活5人，北京WB存活4人，差值为1。",
+    "limit": "仅限于画面中可直接数出的存活队员数量。"
+  }
+}

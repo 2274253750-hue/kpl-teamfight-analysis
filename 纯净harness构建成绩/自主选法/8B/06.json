@@ -1,0 +1,49 @@
+{
+  "id": "06",
+  "model": "qwen3-vl:8b-instruct-q4_K_M",
+  "prompt_sha256": "149bd308ec47c4fe05253290323127d4c7f8404f36d057ddc016ada796aa19d2",
+  "input_montage_sha256": "e95102c24321bd7fea4fd41235b223a7f196d411d31762dccbaac08d2bc96987",
+  "round": "自主选法",
+  "endpoint": "http://127.0.0.1:11434/v1",
+  "adapter": "local_harness.OpenAIProvider.complete",
+  "plugins": [],
+  "skills": [],
+  "tools": [],
+  "request_options": {
+    "temperature": 0,
+    "max_tokens": 650,
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "timeout_s": 600,
+  "shared_input": "../共同输入/06.json",
+  "role": "user",
+  "content_order": [
+    "image_url",
+    "text"
+  ],
+  "started": "2026-11-22T17:52:32.479744+08:00",
+  "finished": "2026-11-22T17:52:37.339602+08:00",
+  "duration_s": 4.86,
+  "attempt": 1,
+  "attempt_log": [],
+  "server_model": "qwen3-vl:8b-instruct-q4_K_M",
+  "server_id": "chatcmpl-992",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 2194,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    },
+    "completion_tokens": 121,
+    "total_tokens": 2315
+  },
+  "raw_response": "{\n  \"method\": \"区间新增击杀与交换差\",\n  \"reason\": \"问题核心是WB在红区击败对手后转向中路的击杀交换优势，需通过击杀数变化判断。\",\n  \"evidence\": \"从07:50到08:20，WB击杀从2升至6，JDG从1升至2，交换差为+4。\",\n  \"limit\": \"时间范围限定在07:50至08:20，对应画面秒数247至262秒。\"\n}",
+  "structured": {
+    "method": "区间新增击杀与交换差",
+    "reason": "问题核心是WB在红区击败对手后转向中路的击杀交换优势，需通过击杀数变化判断。",
+    "evidence": "从07:50到08:20，WB击杀从2升至6，JDG从1升至2，交换差为+4。",
+    "limit": "时间范围限定在07:50至08:20，对应画面秒数247至262秒。"
+  }
+}

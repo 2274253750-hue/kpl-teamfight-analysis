@@ -1,0 +1,49 @@
+{
+  "id": "10",
+  "model": "qwen3-vl:8b-instruct-q4_K_M",
+  "prompt_sha256": "010f21c0959775ae9f302b88d17e52a7edfba5f776eb75b765b2cb2f232e3349",
+  "input_montage_sha256": "8692cae7de922a16646a5778f80bd728d3ae755a400624f85e282d1cf75d076a",
+  "round": "自主选法",
+  "endpoint": "http://127.0.0.1:11434/v1",
+  "adapter": "local_harness.OpenAIProvider.complete",
+  "plugins": [],
+  "skills": [],
+  "tools": [],
+  "request_options": {
+    "temperature": 0,
+    "max_tokens": 650,
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "timeout_s": 600,
+  "shared_input": "../共同输入/10.json",
+  "role": "user",
+  "content_order": [
+    "image_url",
+    "text"
+  ],
+  "started": "2026-11-22T17:52:51.271178+08:00",
+  "finished": "2026-11-22T17:52:55.902534+08:00",
+  "duration_s": 4.631,
+  "attempt": 1,
+  "attempt_log": [],
+  "server_model": "qwen3-vl:8b-instruct-q4_K_M",
+  "server_id": "chatcmpl-549",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 2204,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    },
+    "completion_tokens": 113,
+    "total_tokens": 2317
+  },
+  "raw_response": "{\n  \"method\": \"区间新增击杀与交换差\",\n  \"reason\": \"该方法直接关联战斗中人员交换优势的判定，通过击杀与交换差可推断哪队在暴君争夺中获得优势。\",\n  \"evidence\": \"在164秒至179秒区间，北京WB从0击杀增至2击杀，而北京JDG保持0击杀，显示北京WB获得交换优势。\",\n  \"limit\": \"仅适用于击杀与交换差可明确反映人员交换优势的场景。\"\n}",
+  "structured": {
+    "method": "区间新增击杀与交换差",
+    "reason": "该方法直接关联战斗中人员交换优势的判定，通过击杀与交换差可推断哪队在暴君争夺中获得优势。",
+    "evidence": "在164秒至179秒区间，北京WB从0击杀增至2击杀，而北京JDG保持0击杀，显示北京WB获得交换优势。",
+    "limit": "仅适用于击杀与交换差可明确反映人员交换优势的场景。"
+  }
+}

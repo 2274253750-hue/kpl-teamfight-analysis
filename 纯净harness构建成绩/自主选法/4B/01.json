@@ -1,0 +1,49 @@
+{
+  "id": "01",
+  "model": "qwen3-vl:4b-instruct-q4_K_M",
+  "prompt_sha256": "269c675932de8469088f9c1c60d76b00badc4d9425a966dc33e05812f9720e43",
+  "input_montage_sha256": "62d51851e3e8e5a8a52d3b3579b65a22b42bf4a89870b719e447a7ab3916cb3f",
+  "round": "自主选法",
+  "endpoint": "http://127.0.0.1:11434/v1",
+  "adapter": "local_harness.OpenAIProvider.complete",
+  "plugins": [],
+  "skills": [],
+  "tools": [],
+  "request_options": {
+    "temperature": 0,
+    "max_tokens": 650,
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "timeout_s": 600,
+  "shared_input": "../共同输入/01.json",
+  "role": "user",
+  "content_order": [
+    "image_url",
+    "text"
+  ],
+  "started": "2026-11-22T17:51:29.317410+08:00",
+  "finished": "2026-11-22T17:51:35.375837+08:00",
+  "duration_s": 6.058,
+  "attempt": 1,
+  "attempt_log": [],
+  "server_model": "qwen3-vl:4b-instruct-q4_K_M",
+  "server_id": "chatcmpl-487",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 2444,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens": 102,
+    "total_tokens": 2546
+  },
+  "raw_response": "{\n  \"method\": \"区间新增击杀与交换差\",\n  \"reason\": \"问题核心是确定上海EDG.M何时扳回北京WB的击杀分差，需对比击杀数变化。\",\n  \"evidence\": \"北京WB击杀从8变为9（+1），上海EDG.M从4变为5（+1），发生在0.0秒至13.7秒区间。\",\n  \"limit\": \"0.0秒至13.7秒\"\n}",
+  "structured": {
+    "method": "区间新增击杀与交换差",
+    "reason": "问题核心是确定上海EDG.M何时扳回北京WB的击杀分差，需对比击杀数变化。",
+    "evidence": "北京WB击杀从8变为9（+1），上海EDG.M从4变为5（+1），发生在0.0秒至13.7秒区间。",
+    "limit": "0.0秒至13.7秒"
+  }
+}

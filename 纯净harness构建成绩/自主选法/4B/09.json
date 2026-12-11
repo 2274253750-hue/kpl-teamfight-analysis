@@ -1,0 +1,49 @@
+{
+  "id": "09",
+  "model": "qwen3-vl:4b-instruct-q4_K_M",
+  "prompt_sha256": "af3fe86726e4582f3635283cf855a089747c31bffd4657e367790a3b0a57ccde",
+  "input_montage_sha256": "3e9cf7ebba971175a6f0c09c4e26353112a95f4a1db138bfa3e8c3cc2284faff",
+  "round": "自主选法",
+  "endpoint": "http://127.0.0.1:11434/v1",
+  "adapter": "local_harness.OpenAIProvider.complete",
+  "plugins": [],
+  "skills": [],
+  "tools": [],
+  "request_options": {
+    "temperature": 0,
+    "max_tokens": 650,
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "timeout_s": 600,
+  "shared_input": "../共同输入/09.json",
+  "role": "user",
+  "content_order": [
+    "image_url",
+    "text"
+  ],
+  "started": "2026-11-22T17:51:50.742537+08:00",
+  "finished": "2026-11-22T17:51:52.817661+08:00",
+  "duration_s": 2.075,
+  "attempt": 1,
+  "attempt_log": [],
+  "server_model": "qwen3-vl:4b-instruct-q4_K_M",
+  "server_id": "chatcmpl-567",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 2186,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    },
+    "completion_tokens": 124,
+    "total_tokens": 2310
+  },
+  "raw_response": "{\n  \"method\": \"推进阶段及相邻画面证据间隔\",\n  \"reason\": \"问题询问从交火推进到终局动画的时间跨度，需通过连续画面确认推进动作及时间差。\",\n  \"evidence\": \"画面在497.0秒（红方水晶前平台）和505.0秒（水晶中央有橙色光柱）之间确认推进动作，间隔5.0秒。\",\n  \"limit\": \"仅限于497.0秒至505.0秒区间内可核对的连续画面证据\"\n}",
+  "structured": {
+    "method": "推进阶段及相邻画面证据间隔",
+    "reason": "问题询问从交火推进到终局动画的时间跨度，需通过连续画面确认推进动作及时间差。",
+    "evidence": "画面在497.0秒（红方水晶前平台）和505.0秒（水晶中央有橙色光柱）之间确认推进动作，间隔5.0秒。",
+    "limit": "仅限于497.0秒至505.0秒区间内可核对的连续画面证据"
+  }
+}

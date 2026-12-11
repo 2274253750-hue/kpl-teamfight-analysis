@@ -1,0 +1,25 @@
+size	mode	n	A_play	A_reason	A_id	B_play	B_reason	B_id	both_play	V_A	V_B
+4	auto	01	True	stop	chatcmpl-188	True	stop	chatcmpl-263	True		
+4	auto	02	True	stop	chatcmpl-498	True	stop	chatcmpl-842	True		
+4	auto	03	True	stop	chatcmpl-179	True	stop	chatcmpl-859	True		
+4	auto	07	True	stop	chatcmpl-558	True	stop	chatcmpl-532	True		
+4	auto	08	True	stop	chatcmpl-428	True	stop	chatcmpl-211	True		
+4	auto	09	True	stop	chatcmpl-135	True	stop	chatcmpl-520	True		
+4	guided	01	True	stop	chatcmpl-68	True	stop	chatcmpl-172	True		
+4	guided	02	True	stop	chatcmpl-26	True	stop	chatcmpl-838	True		
+4	guided	03	True	stop	chatcmpl-688	True	stop	chatcmpl-470	True		
+4	guided	07	True	stop	chatcmpl-499	True	stop	chatcmpl-553	True		
+4	guided	08	True	stop	chatcmpl-194	True	stop	chatcmpl-208	True		
+4	guided	09	True	stop	chatcmpl-549	True	stop	chatcmpl-403	True		
+8	auto	01	True	stop	chatcmpl-447	True	stop	chatcmpl-171	True		
+8	auto	02	True	stop	chatcmpl-997	True	stop	chatcmpl-605	True		
+8	auto	03	True	stop	chatcmpl-484	True	stop	chatcmpl-502	True		
+8	auto	07	True	stop	chatcmpl-18	True	stop	chatcmpl-364	True		
+8	auto	08	True	stop	chatcmpl-979	True	stop	chatcmpl-930	True		
+8	auto	09	True	stop	chatcmpl-728	True	stop	chatcmpl-213	True		
+8	guided	01	True	stop	chatcmpl-539	True	stop	chatcmpl-410	True		
+8	guided	02	True	stop	chatcmpl-490	True	stop	chatcmpl-225	True		
+8	guided	03	True	stop	chatcmpl-817	True	stop	chatcmpl-213	True		
+8	guided	07	True	stop	chatcmpl-673	True	stop	chatcmpl-996	True		
+8	guided	08	True	stop	chatcmpl-82	True	stop	chatcmpl-889	True		
+8	guided	09	True	stop	chatcmpl-709	True	stop	chatcmpl-633	True		

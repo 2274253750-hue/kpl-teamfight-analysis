@@ -1,0 +1,49 @@
+{
+  "id": "08",
+  "model": "qwen3-vl:4b-instruct-q4_K_M",
+  "prompt_sha256": "0cb8f374291689ebd5023da50f43035ddfac992c8b45b11cbf6ed9ee025a0911",
+  "input_montage_sha256": "22b4f934d28666a15c64593dfd4389e08be1095a6739b0a4fc3153744615c327",
+  "round": "自主选法",
+  "endpoint": "http://127.0.0.1:11434/v1",
+  "adapter": "local_harness.OpenAIProvider.complete",
+  "plugins": [],
+  "skills": [],
+  "tools": [],
+  "request_options": {
+    "temperature": 0,
+    "max_tokens": 650,
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "timeout_s": 600,
+  "shared_input": "../共同输入/08.json",
+  "role": "user",
+  "content_order": [
+    "image_url",
+    "text"
+  ],
+  "started": "2026-11-22T17:51:48.602296+08:00",
+  "finished": "2026-11-22T17:51:50.738513+08:00",
+  "duration_s": 2.136,
+  "attempt": 1,
+  "attempt_log": [],
+  "server_model": "qwen3-vl:4b-instruct-q4_K_M",
+  "server_id": "chatcmpl-36",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 2302,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    },
+    "completion_tokens": 120,
+    "total_tokens": 2422
+  },
+  "raw_response": "{\n  \"method\": \"两次交锋的地标变化\",\n  \"reason\": \"问题核心是确认主宰被谁带走，需对比两次交锋时双方在地图上的位置变化。\",\n  \"evidence\": \"351秒时主宰在坑内，356秒时画面仍在坑内但已显示击杀，361秒镜头已移开，可推断351-356秒间发生争夺。\",\n  \"limit\": \"仅限351-356秒间主宰坑区域的视觉证据\"\n}",
+  "structured": {
+    "method": "两次交锋的地标变化",
+    "reason": "问题核心是确认主宰被谁带走，需对比两次交锋时双方在地图上的位置变化。",
+    "evidence": "351秒时主宰在坑内，356秒时画面仍在坑内但已显示击杀，361秒镜头已移开，可推断351-356秒间发生争夺。",
+    "limit": "仅限351-356秒间主宰坑区域的视觉证据"
+  }
+}

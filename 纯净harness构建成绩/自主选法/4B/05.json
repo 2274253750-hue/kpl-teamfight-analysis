@@ -1,0 +1,49 @@
+{
+  "id": "05",
+  "model": "qwen3-vl:4b-instruct-q4_K_M",
+  "prompt_sha256": "3e58b4e952d5c0f870ebfd6d29824e47d1925bfa37d24e5eed80b9ba0f5c1f06",
+  "input_montage_sha256": "a55f42c234ccc0b50373ce2d24e8c5e35854c1b174ae3f1845572e0fc5145b88",
+  "round": "自主选法",
+  "endpoint": "http://127.0.0.1:11434/v1",
+  "adapter": "local_harness.OpenAIProvider.complete",
+  "plugins": [],
+  "skills": [],
+  "tools": [],
+  "request_options": {
+    "temperature": 0,
+    "max_tokens": 650,
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "timeout_s": 600,
+  "shared_input": "../共同输入/05.json",
+  "role": "user",
+  "content_order": [
+    "image_url",
+    "text"
+  ],
+  "started": "2026-11-22T17:51:42.353417+08:00",
+  "finished": "2026-11-22T17:51:44.573744+08:00",
+  "duration_s": 2.22,
+  "attempt": 1,
+  "attempt_log": [],
+  "server_model": "qwen3-vl:4b-instruct-q4_K_M",
+  "server_id": "chatcmpl-130",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 2203,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    },
+    "completion_tokens": 139,
+    "total_tokens": 2342
+  },
+  "raw_response": "{\n  \"method\": \"同一地点可见的己方队员与兵线\",\n  \"reason\": \"问题直接询问己方兵线随队员推进到何处，该方法明确考察队员与兵线在特定地点的同步位置。\",\n  \"evidence\": \"在411.5秒画面中，蓝方炮车可见于高地外墙道路，JDG队员在外墙附近；430.0秒画面中，水晶前可见JDG队员与技能，水晶上方仍有血条。\",\n  \"limit\": \"仅限于画面中可见的推进地点及兵线位置，不包含推塔后或未显示的区域\"\n}",
+  "structured": {
+    "method": "同一地点可见的己方队员与兵线",
+    "reason": "问题直接询问己方兵线随队员推进到何处，该方法明确考察队员与兵线在特定地点的同步位置。",
+    "evidence": "在411.5秒画面中，蓝方炮车可见于高地外墙道路，JDG队员在外墙附近；430.0秒画面中，水晶前可见JDG队员与技能，水晶上方仍有血条。",
+    "limit": "仅限于画面中可见的推进地点及兵线位置，不包含推塔后或未显示的区域"
+  }
+}

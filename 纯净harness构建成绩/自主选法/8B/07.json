@@ -1,0 +1,49 @@
+{
+  "id": "07",
+  "model": "qwen3-vl:8b-instruct-q4_K_M",
+  "prompt_sha256": "b3d3c275873c214ce99008172d8f62dded89b7c933078c1efacb421af904cb67",
+  "input_montage_sha256": "ff1da69f5699872037fd218b187d6bdca336532100d0ac17f3b45a583ff92e78",
+  "round": "自主选法",
+  "endpoint": "http://127.0.0.1:11434/v1",
+  "adapter": "local_harness.OpenAIProvider.complete",
+  "plugins": [],
+  "skills": [],
+  "tools": [],
+  "request_options": {
+    "temperature": 0,
+    "max_tokens": 650,
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "timeout_s": 600,
+  "shared_input": "../共同输入/07.json",
+  "role": "user",
+  "content_order": [
+    "image_url",
+    "text"
+  ],
+  "started": "2026-11-22T17:52:37.343518+08:00",
+  "finished": "2026-11-22T17:52:41.663018+08:00",
+  "duration_s": 4.319,
+  "attempt": 1,
+  "attempt_log": [],
+  "server_model": "qwen3-vl:8b-instruct-q4_K_M",
+  "server_id": "chatcmpl-528",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 2289,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    },
+    "completion_tokens": 100,
+    "total_tokens": 2389
+  },
+  "raw_response": "{\n  \"method\": \"同队中立资源计数增量\",\n  \"reason\": \"问题核心是哪队兑现了中立资源，需追踪中立资源计数变化。\",\n  \"evidence\": \"在10:21帧，北京WB的龙形图标从2升至3，表明其兑现了暗影暴君。\",\n  \"limit\": \"仅限于10:21帧的龙形图标读数变化。\"\n}",
+  "structured": {
+    "method": "同队中立资源计数增量",
+    "reason": "问题核心是哪队兑现了中立资源，需追踪中立资源计数变化。",
+    "evidence": "在10:21帧，北京WB的龙形图标从2升至3，表明其兑现了暗影暴君。",
+    "limit": "仅限于10:21帧的龙形图标读数变化。"
+  }
+}

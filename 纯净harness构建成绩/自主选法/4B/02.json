@@ -1,0 +1,49 @@
+{
+  "id": "02",
+  "model": "qwen3-vl:4b-instruct-q4_K_M",
+  "prompt_sha256": "035299cdb1b2473be844b0a6b9a0c0db451bb6a62da22de730c6f3ac683c9065",
+  "input_montage_sha256": "57af659abfdf4c1c2ce8907cd329ffbbfb75e66f42f45934dd81ae21d9662c1f",
+  "round": "自主选法",
+  "endpoint": "http://127.0.0.1:11434/v1",
+  "adapter": "local_harness.OpenAIProvider.complete",
+  "plugins": [],
+  "skills": [],
+  "tools": [],
+  "request_options": {
+    "temperature": 0,
+    "max_tokens": 650,
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "timeout_s": 600,
+  "shared_input": "../共同输入/02.json",
+  "role": "user",
+  "content_order": [
+    "image_url",
+    "text"
+  ],
+  "started": "2026-11-22T17:51:35.379324+08:00",
+  "finished": "2026-11-22T17:51:38.210344+08:00",
+  "duration_s": 2.831,
+  "attempt": 1,
+  "attempt_log": [],
+  "server_model": "qwen3-vl:4b-instruct-q4_K_M",
+  "server_id": "chatcmpl-759",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 2657,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    },
+    "completion_tokens": 137,
+    "total_tokens": 2794
+  },
+  "raw_response": "{\n  \"method\": \"团队经济差\",\n  \"reason\": \"问题直接询问哪段推进使上海队经济领先，需对比经济数值变化。\",\n  \"evidence\": \"第21.166667秒时经济差为0，第22.283333秒时上海领先0.3k，第28秒时上海领先0.3k，第33秒时上海领先1.3k，第37秒时上海领先1.6k。\",\n  \"limit\": \"仅限于经济数值变化的连续区间，不涉及地图位置或选手状态。\"\n}",
+  "structured": {
+    "method": "团队经济差",
+    "reason": "问题直接询问哪段推进使上海队经济领先，需对比经济数值变化。",
+    "evidence": "第21.166667秒时经济差为0，第22.283333秒时上海领先0.3k，第28秒时上海领先0.3k，第33秒时上海领先1.3k，第37秒时上海领先1.6k。",
+    "limit": "仅限于经济数值变化的连续区间，不涉及地图位置或选手状态。"
+  }
+}

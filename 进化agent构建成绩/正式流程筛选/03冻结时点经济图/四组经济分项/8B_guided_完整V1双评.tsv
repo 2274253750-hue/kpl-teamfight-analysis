@@ -1,0 +1,5 @@
+arm	maker	mode	clip	judge	valid_receipt	marks	V1_points	complete_V	request_id	sheet_sha256
+empty_points	8	guided	03	4	True	[1, 1, 1, 0, 0, 1, 1]	17.857142857142858	None	chatcmpl-727	35530a0494a12764186487090fe70b90da66b48a1646eb33a2f472d259baeed0
+empty_points	8	guided	03	8	True	[1, 1, 1, 0, 0, 1, 1]	17.857142857142858	None	chatcmpl-235	35530a0494a12764186487090fe70b90da66b48a1646eb33a2f472d259baeed0
+verified_points	8	guided	03	4	True	[1, 1, 1, 1, 1, 1, 1]	25.0	None	chatcmpl-742	6cd36404bd2893de6ecdc33428674c37f230b63701f2b58e6f6282e9f847807e
+verified_points	8	guided	03	8	True	[1, 1, 1, 1, 1, 1, 1]	25.0	None	chatcmpl-922	6cd36404bd2893de6ecdc33428674c37f230b63701f2b58e6f6282e9f847807e

@@ -1,0 +1,49 @@
+{
+  "id": "03",
+  "model": "qwen3-vl:4b-instruct-q4_K_M",
+  "prompt_sha256": "cfae944299bdf58971793cb7a10e0adcab86fd1082916638b981d44f2815dc04",
+  "input_montage_sha256": "c1678393a0661afe1a371fc9ddbcc55e3b5cbfd1f52eaa5231498bf4233bac34",
+  "round": "自主选法",
+  "endpoint": "http://127.0.0.1:11434/v1",
+  "adapter": "local_harness.OpenAIProvider.complete",
+  "plugins": [],
+  "skills": [],
+  "tools": [],
+  "request_options": {
+    "temperature": 0,
+    "max_tokens": 650,
+    "response_format": {
+      "type": "json_object"
+    }
+  },
+  "timeout_s": 600,
+  "shared_input": "../共同输入/03.json",
+  "role": "user",
+  "content_order": [
+    "image_url",
+    "text"
+  ],
+  "started": "2026-11-22T17:51:38.213846+08:00",
+  "finished": "2026-11-22T17:51:40.292395+08:00",
+  "duration_s": 2.079,
+  "attempt": 1,
+  "attempt_log": [],
+  "server_model": "qwen3-vl:4b-instruct-q4_K_M",
+  "server_id": "chatcmpl-77",
+  "finish_reason": "stop",
+  "usage": {
+    "prompt_tokens": 2205,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    },
+    "completion_tokens": 121,
+    "total_tokens": 2326
+  },
+  "raw_response": "{\n  \"method\": \"两次交锋的地标变化\",\n  \"reason\": \"问题询问的是两次交锋后双方下一次接触的具体地点，而该方法直接记录了两次交锋时两队在地图上的相对位置变化。\",\n  \"evidence\": \"第一次交锋在中路左岸、河段上侧，第二次在中路己侧、中塔前，表明双方在中路区域发生了位置转移。\",\n  \"limit\": \"仅限于三次画面中记录的交锋地点，未包含其他可能的交锋点。\"\n}",
+  "structured": {
+    "method": "两次交锋的地标变化",
+    "reason": "问题询问的是两次交锋后双方下一次接触的具体地点，而该方法直接记录了两次交锋时两队在地图上的相对位置变化。",
+    "evidence": "第一次交锋在中路左岸、河段上侧，第二次在中路己侧、中塔前，表明双方在中路区域发生了位置转移。",
+    "limit": "仅限于三次画面中记录的交锋地点，未包含其他可能的交锋点。"
+  }
+}
