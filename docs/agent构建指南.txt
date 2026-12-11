@@ -1,0 +1,33 @@
+﻿最小安装清单：现有local-harness、本机已部署的两款Qwen3-VL；默认无额外skill，经济核验按场景加载仓库自带的kpl_lab/frame_tools.py。
+
+python -m local_harness models
+python -X utf8 -m local_harness run --config kpl_lab/bootstrap.toml --model qwen3-vl:4b-instruct-q4_K_M --plugin kpl_lab/frame_tools.py --show-tools "调用 extract_frame，case 为 3，second 为 9.5，region 为 full，返回原始证据路径。"
+
+8B用qwen3-vl:8b-instruct-q4_K_M。
+
+操作规范：
+- 两模型独立空会话抄录同一局内时钟与双方金额；
+- 对照原帧OCR结果；
+- 三方同意后写入经济图；
+- 实际值与最近观测区分标时；
+- 每次返修须配等调用、等输入预算的复读对照；
+- 缺片仅计成片率，成对有片且均有完整分数才计质量；
+- 相同提示不保证视频文件逐字节相同。
+
+本项目历史受控预实验编号：1144/1279 与 1174。其中1279经济分项实测仅能指导“存在原帧时的定点回填”，不可据此推断为两本地模型自主选出了“整片最佳配置”。
+
+后续独立编排中，02段运行2055已完成4组同读数补点/回填成片比对，50.600秒可复看。
+
+1. 验证 experiment_bootstrap/1090.03.points.commands.ps1.txt 和 experiment_bootstrap/1090.03.renders.commands.ps1.txt 是否存在，仅当真实存在时执行。  
+2. 查看 experiment_bootstrap/1144.frozen_matches.tsv，确认成片19.000秒原图与冻结机会的对应关系。  
+3. 查看 experiment_bootstrap/1279.group-read.commands.ps1.txt，复核四组两裁判的命令执行逻辑。  
+（所有操作均在 local-harness 目录内，保留原输出；如需重制，使用独立输出目录）
+
+# 读取七项复做指令
+Get-Content -Encoding utf8 experiment_bootstrap/1599.preview.txt
+
+# 新命名六段四组无附加skill基线（已存视频会跳过，仅复跑时执行）
+python -X utf8 -m qwen_experiment.run_skill_batch replay_formal2_no_skills
+
+# 读第03段V1四组双评核验的原始命令并供操作者在同一目录按记录顺序执行
+Get-Content -Encoding utf8 experiment_bootstrap/1279.group-read.commands.ps1.txt
