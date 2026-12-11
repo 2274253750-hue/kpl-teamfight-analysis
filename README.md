@@ -32,6 +32,6 @@
 
 ## 原始素材与构建
 
-8 个原始 MP4 保留各自的文件名。素材清单列出了字节数、SHA-256，以及每个文件所属的下载包。渲染脚本和案例数据在仓库中可直接浏览。通过归档中的模型答卷、原声轨和面板输入，可以重建指定片段。[素材清单](build/原始素材.tsv) · [构建步骤](build/README.md) · [GitHub Releases](https://github.com/2274253750-hue/kpl-teamfight-analysis/releases)
+8 个原始 MP4 保留各自的文件名。素材清单列出了字节数、SHA-256，以及每个文件所属的下载包。渲染脚本和案例数据在仓库中可直接浏览。通过归档中的模型答卷、原声轨和面板输入，可以重建指定片段。[素材清单](build/原始素材.tsv) · [构建步骤](build/README.md) · [下载原始回放和构建包（source-build-v1）](https://github.com/2274253750-hue/kpl-teamfight-analysis/releases/tag/source-build-v1)
 
 表中成绩取自已经完成的两轮实验，调参方案记录后续验证设计。
