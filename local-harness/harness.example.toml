@@ -1,0 +1,9 @@
+# 传 --config harness.example.toml 时生效。取消相应注释可启用扩展。
+base_url = "http://127.0.0.1:11434/v1"
+# model = "gemma3:4b"
+timeout = 120
+max_tool_rounds = 6
+# system_prompt = "用中文回答。"
+# api_key_env = "LOCAL_HARNESS_API_KEY"
+# skills = ["examples/skills/summary"]
+# plugins = ["examples/plugins/text_stats.py"]

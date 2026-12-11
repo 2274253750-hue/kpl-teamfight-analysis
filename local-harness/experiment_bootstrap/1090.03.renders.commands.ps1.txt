@@ -1,0 +1,48 @@
+if(!(Test-Path -LiteralPath 'qwen_experiment/runs/empty_points/4/auto/03/movie.mp4')){
+New-Item -ItemType Directory -Path 'qwen_experiment/runs/empty_points/4/auto/03/base' -ErrorAction Stop | Out-Null
+Copy-Item -LiteralPath qwen_experiment/runs/baseline/4/auto/03/analysis.json -Destination qwen_experiment/runs/empty_points/4/auto/03/analysis.json -ErrorAction Stop
+python -X utf8 -m qwen_experiment.export_points 4 auto 03 empty_points kpl_lab/empty_points.json > experiment_bootstrap/1090.03.4.auto.empty_points.test.txt 2>&1
+if($LASTEXITCODE -ne 0){exit $LASTEXITCODE}
+}
+if(!(Test-Path -LiteralPath 'qwen_experiment/runs/verified_points/4/auto/03/movie.mp4')){
+New-Item -ItemType Directory -Path 'qwen_experiment/runs/verified_points/4/auto/03/base' -ErrorAction Stop | Out-Null
+Copy-Item -LiteralPath qwen_experiment/runs/baseline/4/auto/03/analysis.json -Destination qwen_experiment/runs/verified_points/4/auto/03/analysis.json -ErrorAction Stop
+python -X utf8 -m qwen_experiment.export_points 4 auto 03 verified_points qwen_experiment/active_economy_readings/03/points.json > experiment_bootstrap/1090.03.4.auto.verified_points.test.txt 2>&1
+if($LASTEXITCODE -ne 0){exit $LASTEXITCODE}
+}
+if(!(Test-Path -LiteralPath 'qwen_experiment/runs/empty_points/4/guided/03/movie.mp4')){
+New-Item -ItemType Directory -Path 'qwen_experiment/runs/empty_points/4/guided/03/base' -ErrorAction Stop | Out-Null
+Copy-Item -LiteralPath qwen_experiment/runs/baseline/4/guided/03/analysis.json -Destination qwen_experiment/runs/empty_points/4/guided/03/analysis.json -ErrorAction Stop
+python -X utf8 -m qwen_experiment.export_points 4 guided 03 empty_points kpl_lab/empty_points.json > experiment_bootstrap/1090.03.4.guided.empty_points.test.txt 2>&1
+if($LASTEXITCODE -ne 0){exit $LASTEXITCODE}
+}
+if(!(Test-Path -LiteralPath 'qwen_experiment/runs/verified_points/4/guided/03/movie.mp4')){
+New-Item -ItemType Directory -Path 'qwen_experiment/runs/verified_points/4/guided/03/base' -ErrorAction Stop | Out-Null
+Copy-Item -LiteralPath qwen_experiment/runs/baseline/4/guided/03/analysis.json -Destination qwen_experiment/runs/verified_points/4/guided/03/analysis.json -ErrorAction Stop
+python -X utf8 -m qwen_experiment.export_points 4 guided 03 verified_points qwen_experiment/active_economy_readings/03/points.json > experiment_bootstrap/1090.03.4.guided.verified_points.test.txt 2>&1
+if($LASTEXITCODE -ne 0){exit $LASTEXITCODE}
+}
+if(!(Test-Path -LiteralPath 'qwen_experiment/runs/empty_points/8/auto/03/movie.mp4')){
+New-Item -ItemType Directory -Path 'qwen_experiment/runs/empty_points/8/auto/03/base' -ErrorAction Stop | Out-Null
+Copy-Item -LiteralPath qwen_experiment/runs/baseline/8/auto/03/analysis.json -Destination qwen_experiment/runs/empty_points/8/auto/03/analysis.json -ErrorAction Stop
+python -X utf8 -m qwen_experiment.export_points 8 auto 03 empty_points kpl_lab/empty_points.json > experiment_bootstrap/1090.03.8.auto.empty_points.test.txt 2>&1
+if($LASTEXITCODE -ne 0){exit $LASTEXITCODE}
+}
+if(!(Test-Path -LiteralPath 'qwen_experiment/runs/verified_points/8/auto/03/movie.mp4')){
+New-Item -ItemType Directory -Path 'qwen_experiment/runs/verified_points/8/auto/03/base' -ErrorAction Stop | Out-Null
+Copy-Item -LiteralPath qwen_experiment/runs/baseline/8/auto/03/analysis.json -Destination qwen_experiment/runs/verified_points/8/auto/03/analysis.json -ErrorAction Stop
+python -X utf8 -m qwen_experiment.export_points 8 auto 03 verified_points qwen_experiment/active_economy_readings/03/points.json > experiment_bootstrap/1090.03.8.auto.verified_points.test.txt 2>&1
+if($LASTEXITCODE -ne 0){exit $LASTEXITCODE}
+}
+if(!(Test-Path -LiteralPath 'qwen_experiment/runs/empty_points/8/guided/03/movie.mp4')){
+New-Item -ItemType Directory -Path 'qwen_experiment/runs/empty_points/8/guided/03/base' -ErrorAction Stop | Out-Null
+Copy-Item -LiteralPath qwen_experiment/runs/baseline/8/guided/03/analysis.json -Destination qwen_experiment/runs/empty_points/8/guided/03/analysis.json -ErrorAction Stop
+python -X utf8 -m qwen_experiment.export_points 8 guided 03 empty_points kpl_lab/empty_points.json > experiment_bootstrap/1090.03.8.guided.empty_points.test.txt 2>&1
+if($LASTEXITCODE -ne 0){exit $LASTEXITCODE}
+}
+if(!(Test-Path -LiteralPath 'qwen_experiment/runs/verified_points/8/guided/03/movie.mp4')){
+New-Item -ItemType Directory -Path 'qwen_experiment/runs/verified_points/8/guided/03/base' -ErrorAction Stop | Out-Null
+Copy-Item -LiteralPath qwen_experiment/runs/baseline/8/guided/03/analysis.json -Destination qwen_experiment/runs/verified_points/8/guided/03/analysis.json -ErrorAction Stop
+python -X utf8 -m qwen_experiment.export_points 8 guided 03 verified_points qwen_experiment/active_economy_readings/03/points.json > experiment_bootstrap/1090.03.8.guided.verified_points.test.txt 2>&1
+if($LASTEXITCODE -ne 0){exit $LASTEXITCODE}
+}

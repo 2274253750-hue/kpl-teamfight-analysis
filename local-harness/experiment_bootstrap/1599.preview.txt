@@ -1,0 +1,7 @@
+python -X utf8 -m qwen_experiment.run_skill_batch replay_baseline_reproduction .\examples\skills\summary\SKILL.md .\kpl_lab\skills\map\SKILL.md .\kpl_lab\skills\turn\SKILL.md
+python -X utf8 -m qwen_experiment.run_skill_batch replay_enhanced_validation .\kpl_lab\skills\economy\SKILL.md .\kpl_lab\skills\repair1\SKILL.md .\kpl_lab\skills\select\SKILL.md
+python -X utf8 -m qwen_experiment.run_skill_batch replay_formal2_no_skills
+python -X utf8 -m qwen_experiment.run_skill_batch replay_formal2_summary_skill examples/skills/summary/SKILL.md
+python -X utf8 -m qwen_experiment.run_skill_batch replay_formal_spec_economy_skill .\kpl_lab\skills\economy\SKILL.md
+python -X utf8 -m qwen_experiment.run_skill_batch replay_formal_spec_map_skill .\kpl_lab\skills\map\SKILL.md
+python -X utf8 -m qwen_experiment.run_skill_batch replay_formal_spec_repair2_skill .\kpl_lab\skills\repair2\SKILL.md

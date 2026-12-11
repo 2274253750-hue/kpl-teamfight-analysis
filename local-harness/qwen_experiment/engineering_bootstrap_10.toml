@@ -1,0 +1,11 @@
+# kpl_lab/bootstrap.toml
+
+base_url = "http://127.0.0.1:11434/v1"
+timeout = 600
+max_tool_rounds = 10  # ← 你改这里
+
+# 其他参数保持原样，不要动
+# system_prompt = ""
+# api_key_env = ""
+# skills = ()
+# plugins = ()
